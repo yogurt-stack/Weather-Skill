@@ -1,0 +1,4 @@
+interface:
+  display_name: "云遥天气"
+  short_description: "使用云遥宇航 DataBox 查询格点预报、气象站时序和模式起报时间"
+  default_prompt: "用 $yunyao-weather 查询 yy_master 产品的最近一次起报时间，给出 UTC 和北京时间。"
